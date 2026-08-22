@@ -1,0 +1,8 @@
+# Conda environment on the server: deception (Python 3.11.0)
+-r base.txt
+numpy==2.4.4
+torch==2.5.1
+torchvision==0.20.1
+transformers==4.57.0
+accelerate==1.13.0
+flash-attn==2.8.3

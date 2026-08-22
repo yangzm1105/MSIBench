@@ -1,0 +1,2 @@
+-r base.txt
+openai==2.34.0
